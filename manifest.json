@@ -1,0 +1,29 @@
+{
+  "slug": "bling-fiscal-shield-ncm-cest-compliance-audi",
+  "name": "Bling Fiscal-Shield NCM/CEST Compliance Auditor",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Fiscal & Tax Automation",
+  "pitch_summary": "Automates real-time validation of NCM/CEST/CFOP codes against current SEFAZ tables before NF-e issuance, preventing costly fiscal fines and blocking shipments with incorrect tax classification. Reduces manual tax-mapping labor by 90% and eliminates 100% of rejection errors due to outdated fiscal metadata.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "validate_fiscal_classification",
+    "sync_tax_metadata_update",
+    "generate_compliance_audit_report"
+  ],
+  "sample_payload": {
+    "product_id": "123456789",
+    "ncm_code": "8517.12.31",
+    "cest_code": "21.054.00",
+    "uf_origem": "SP",
+    "uf_destino": "RJ",
+    "is_simples_nacional": true,
+    "auto_fix_enabled": true
+  },
+  "scopes": [
+    "produtos.read",
+    "produtos.write",
+    "notas_fiscais.read",
+    "notas_fiscais.write"
+  ],
+  "payment_url": "https://buy.stripe.com/dRmbJ37c5aOmd4wfQD9N13j"
+}
